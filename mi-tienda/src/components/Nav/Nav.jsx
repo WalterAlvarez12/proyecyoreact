@@ -10,7 +10,6 @@ export const Nav = () => {
     <nav>
       <ul className="nav-list">
         <li><Link to="/">Inicio</Link></li>
-        <li><Link to="/contacto">Contacto</Link></li>
         <li>
           <Link to="/cart">
             Carrito
