@@ -19,9 +19,8 @@ export const ItemDetailContainer = () => {
         return res.json();
       })
       .then((data) => {
-        const found = Array.isArray(data)
-          ? data.find((product) => String(product.id) === String(id))
-          : null;
+        const list = Array.isArray(data) ? data : data.products || [];
+        const found = list.find((product) => String(product.id) === String(id));
 
         if (!found) {
           throw new Error("Producto no encontrado");
