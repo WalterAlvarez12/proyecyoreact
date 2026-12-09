@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "iphone16",
+    "price": 15000,
+    "description": "Ultimo modelo.",
+    "image": "/img/footware/iphone16.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "iphone15",
+    "price": 28000,
+    "description": "Ante ultimo modelo.",
+    "image": "/img/footware/iphone15.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "iphone14",
+    "price": 20000,
+    "description": "Modelo anterior.",
+    "image": "/img/footware/iphone14.jpeg"           
+  },
+  {
+    "id": 4,
+    "name": "iphone13",
+    "price": 15000,
+    "description": "Modelo anterior.",
+    "image": "/img/footware/iphone13.jpeg"    
+  },
+  {
+    "id": 5,
+    "name": "iphone12",
+    "price": 10000,
+    "description": "Modelo anterior.",
+    "image": "/img/footware/iphone12.jpeg"    
+  },
+  {
+    "id": 6,
+    "name": "iphone11",
+    "price": 8000,
+    "description": "Modelo anterior.",
+    "image": "/img/footware/iphone11.jpeg"    
+    }
+]

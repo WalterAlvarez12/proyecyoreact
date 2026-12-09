@@ -1,0 +1,25 @@
+.detail-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+.detail-wrapper .card {
+  max-width: 420px;
+  width: 100%;
+}
+
+.detail-wrapper .btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.detail-wrapper .btn:hover {
+  background-color: #1d4ed8;
+}
