@@ -1,18 +1,16 @@
-import { useCart } from "../../context/CartContext"
+import { useCart } from "../../context/CartContext";
 
 export const CartSummary = () => {
-    const { getCartTotal, checkout } = useCart();
+  const { getCartTotal, checkout } = useCart();
 
-    const total = getCartTotal();
+  const total = getCartTotal();
 
-    return (
+  return (
     <>
-    <p>Total a pagar: ${total} </p>
-        <button className="btn bg-sucess primary" onClick={checkout}>
-            Finalizar Compra
-        </button>
+      <p>TOTAL A PAGAR:👉 ${total} </p>
+      <button className="btn bg-success primary" onClick={checkout}>
+        FINALIZAR COMPRA
+      </button>
     </>
-    
-    );
-
+  );
 };

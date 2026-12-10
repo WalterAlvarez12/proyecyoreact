@@ -9,7 +9,7 @@ export const Header = () => {
       <div className="logo-container">
         <Link to="/">
           <img src={logo} alt="logo tienda" />
-          <span>Mi Tienda</span>
+          <span>Infinity Cell</span>
         </Link>
       </div>
       <Nav />

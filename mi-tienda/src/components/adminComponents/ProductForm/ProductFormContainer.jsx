@@ -31,11 +31,10 @@ export const ProductFormContainer = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    //modificamos los estados para el "loading mientras se procesa"
+
     setErrors({});
     setLoading(true);
 
-    //validar inputs
     const newErrors = validateProduct({ ...product, file });
     if (Object.keys(newErrors).length > 0) {
       setErrors(newErrors);
@@ -44,24 +43,23 @@ export const ProductFormContainer = () => {
     }
 
     try {
-      //subir la imagen
+
       const imageUrl = await uploadImage(file);
 
-      //armar la estructura del producto
+
       const productData = {
         ...product,
         price: Number(product.price),
         image: imageUrl,
       };
 
-      //alta
+  
       const id = await createProduct(productData);
-      //vaciar formulario
+
       setProduct({ name: "", price: "", category: "", description: "" });
       setFile(null);
 
-      //navegar a la pagina de exito
-      navigate(`/admin/products/success/${id}`, { replace: true });
+      navigate("/", { replace: true });
     } catch (error) {
       setErrors({ general: error.message });
     } finally {
